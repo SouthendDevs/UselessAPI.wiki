@@ -15,3 +15,7 @@ eg “I really like cats” -> “ ‘I really like cats’ - Barack Obama”
 accepts a value
 if the value is a number, returns the number
 if the value is not a number, returns an error “Could not convert ‘x’ to a number”
+
+## Counter
+Adds 1 to the count, and returns.
+The count is global to the site.
