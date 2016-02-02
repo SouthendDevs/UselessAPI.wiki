@@ -6,3 +6,7 @@ Returns an empty string
 
 ## Truncate
 Randomly truncates the string provided
+
+## Quote By
+Send in a string, and it returns it as a quote from a random person
+eg “I really like cats” -> “ ‘I really like cats’ - Barack Obama”
