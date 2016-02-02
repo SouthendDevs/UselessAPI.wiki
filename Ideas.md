@@ -10,3 +10,8 @@ Randomly truncates the string provided
 ## Quote By
 Send in a string, and it returns it as a quote from a random person
 eg “I really like cats” -> “ ‘I really like cats’ - Barack Obama”
+
+## Convert To Number
+accepts a value
+if the value is a number, returns the number
+if the value is not a number, returns an error “Could not convert ‘x’ to a number”
